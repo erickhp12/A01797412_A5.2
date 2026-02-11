@@ -1,0 +1,12 @@
+[
+    {"title": "Laptop", "price": 15000.00},
+    {"title": "Mouse", "price": 250.50},
+    {"title": "Keyboard", "price": 450.00},
+    {"title": "Monitor", "price": 5500.00},
+    {"title": "USB Cable", "price": 120.00},
+    {"title": "Headphones", "price": 890.00},
+    {"title": "Webcam", "price": 1200.00},
+    {"title": "Desk Chair", "price": 3500.00},
+    {"title": "External HDD", "price": 1800.00},
+    {"title": "Printer", "price": 4200.00}
+]

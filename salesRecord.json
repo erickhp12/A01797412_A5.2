@@ -1,0 +1,17 @@
+[
+  {"Product": "Laptop", "Quantity": 3},
+  {"Product": "Mouse", "Quantity": 10},
+  {"Product": "Keyboard", "Quantity": 5},
+  {"Product": "Monitor", "Quantity": 2},
+  {"Product": "USB Cable", "Quantity": 20},
+  {"Product": "Headphones", "Quantity": 7},
+  {"Product": "Webcam", "Quantity": 4},
+  {"Product": "Desk Chair", "Quantity": 1},
+  {"Product": "External HDD", "Quantity": 3},
+  {"Product": "Printer", "Quantity": 2},
+  {"Product": "InvalidProduct", "Quantity": 5},
+  {"Product": "Laptop", "Quantity": 1},
+  {"Product": "Mouse", "Quantity": 5},
+  {"Product": "Monitor", "Quantity": 1},
+  {"Product": "Keyboard", "Quantity": "three"}
+]
